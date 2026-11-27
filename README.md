@@ -9,3 +9,19 @@ C(ε, Ω) = 1 − |½ Tr(U_Had† U(ε, Ω))|² with gradient descent.
 - `exam_description.pdf` – exam/submission requirements
 
 **Deadline:** 30 November 2026 (WISEflow).
+
+## Setup
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+pip install -e .
+pytest
+```
+
+## Layout
+
+- `src/hadamard/` – simulation and optimization code
+- `tests/` – unit tests
+- `figures/` – generated plots
