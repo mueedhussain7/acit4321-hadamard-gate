@@ -25,3 +25,11 @@ pytest
 - `src/hadamard/` – simulation and optimization code
 - `tests/` – unit tests
 - `figures/` – generated plots
+
+## Reproduce results
+
+```bash
+python scripts/run_optimization.py   # multi-start gradient descent
+python scripts/validate_gate.py      # fidelity, sensitivity and robustness checks
+python scripts/make_figures.py       # figures/ (landscape grid cached in results/, ~1 min first run)
+```
